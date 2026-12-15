@@ -200,7 +200,7 @@ max_run_seconds = 300
 ## Configure Event Notifications
 
 Event notifications allow other systems to receive notifications when
-consents or user data change. See the [Event Notification Guide](event-notification-guide.md)
+consents or user data change. See the [Event Notification Guide](../event-notification-guide.md)
 for a complete walkthrough of creating topics and subscriptions.
 
 ```toml
@@ -328,7 +328,7 @@ worker_shutdown_timeout_seconds = 5
 - `worker_shutdown_timeout_seconds` — How long to wait for in-flight
   deliveries to complete when the server shuts down.
 
-See the [Event Notification Guide](event-notification-guide.md) for more on
+See the [Event Notification Guide](../event-notification-guide.md) for more on
 any of these.
 
 ## Next Steps

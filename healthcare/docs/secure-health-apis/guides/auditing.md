@@ -279,7 +279,7 @@ Audit logging supports regulatory requirements for access tracking and accountab
 ## Related Topics
 
 - [SMART on FHIR Overview](./smart-on-fhir-overview.md)
-- [Consent Management](./consent-management.md)
+- [Consent Management](../../consent-management/overview.md)
 - [HIPAA Compliance](../../compliance/hipaa.md)
 - [GDPR Compliance](../../compliance/gdpr.md)
 - [US Core Compliance](../../compliance/us-core.md)
